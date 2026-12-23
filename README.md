@@ -35,8 +35,12 @@ $ whoami
 
 ## Open Source
 
+- **redisson** [#7529](https://github.com/redisson/redisson/pull/7529) · 머지됨 (2026.12.23)  
+  `RMapCacheNative`에 여러 항목을 TTL 0으로 저장하면 만료 없이 저장되지 않고 삭제되던 문제 수정
 - **spring-boot-data-source-decorator** [#198](https://github.com/gavlyukovskiy/spring-boot-data-source-decorator/pull/198) · 머지됨 (2026.10.21) · [블로그 글](https://janghyeok.tistory.com/66)  
   라이브러리가 Spring Boot BOM을 사용하는 쪽에 전파해 의존성 버전을 바꾸던 문제 수정
+- **redisson** [#7530](https://github.com/redisson/redisson/pull/7530) · 머지됨 (2026.12.23)  
+  `RMapCacheNative` 만료 시간 설정 메서드 8개의 Javadoc에서 TTL 0 설명을 실제 동작에 맞게 수정
 - **springdoc.github.io** [#108](https://github.com/springdoc/springdoc.github.io/pull/108) · 응답 대기  
   v2 문서의 Spring Boot 호환 표 정리
 
